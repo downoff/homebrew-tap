@@ -6,24 +6,24 @@
 class Praex < Formula
   desc "Open source AI coding agent for the terminal"
   homepage "https://praex.ai"
-  version "0.1.59"
+  version "0.1.60"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ailucius/praex-cli/releases/download/v0.1.59/praex-darwin-arm64.tar.gz"
-      sha256 "6658cdaed3334880572a47bbb2a6c8a82dcffa802b1c1b92e1bb51404489a3de"
+      url "https://github.com/ailucius/praex-cli/releases/download/v0.1.60/praex-darwin-arm64.tar.gz"
+      sha256 "bd943bc7d4e0a106e4e019ead1d701fb82fa5df240cfcb4ce6da72e850739803"
     end
     on_intel do
-      url "https://github.com/ailucius/praex-cli/releases/download/v0.1.59/praex-darwin-x64.tar.gz"
-      sha256 "af6a89eeacbcdd475b7e4d41d73829ccaaa9635c5bb8c2d24f843b3dcdc79da6"
+      url "https://github.com/ailucius/praex-cli/releases/download/v0.1.60/praex-darwin-x64.tar.gz"
+      sha256 "a3c5c8b6d025c06950f89393464542b09a77d7d525a12f33531ff912945fe41e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ailucius/praex-cli/releases/download/v0.1.59/praex-linux-x64.tar.gz"
-      sha256 "d8fd926871cc704e79b9843bc417333052ddd452c6504f3b2d3b6592071fe60b"
+      url "https://github.com/ailucius/praex-cli/releases/download/v0.1.60/praex-linux-x64.tar.gz"
+      sha256 "9bc65d42493ea13f0854204f055acdf8abd9c07d572d58b4ed71270fe9ddd6bf"
     end
   end
 
